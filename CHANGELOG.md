@@ -4,6 +4,13 @@ All notable changes to this project are documented in this file. The project
 follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [0.1.11](https://github.com/dbrockman/dictionary/compare/v0.1.10...v0.1.11) - 2026-11-30
+
+### Changed
+
+- Update GPUI Kit to 0.11.0
+- Update dependencies
+
 ## [0.1.10](https://github.com/dbrockman/dictionary/compare/v0.1.9...v0.1.10) - 2026-11-18
 
 ### Changed
